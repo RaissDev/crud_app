@@ -1,0 +1,141 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.Dashboard {
+    display: flex;
+    justify-content: space-between;
+    background-color: grey;
+    text-align: center;
+    height: 50px;
+    position: sticky;
+    top: 0;
+}
+
+.Dashboard nav {
+    margin: 6px;
+}
+
+a {
+    padding-left: 20px;
+    text-decoration: none;
+    color: aliceblue;
+}
+
+h2 {
+    color: rgb(240, 234, 234);
+    margin: 0px;
+    text-align: center;
+}
+
+#i2 {
+    color: rgb(147, 147, 202);
+    font-size: x-large;
+}
+
+#i1 {
+    color: #3961b9;
+    font-size: xx-large;
+}
+
+#i3 {
+    color: rgb(255, 255, 255);
+    font-size: x-large²;
+}
+
+/* <reset-style> ============================ */
+a {
+    text-decoration: none;
+}
+
+/* <main-style> ============================ */
+.menu__link {
+    color: #d7cece;
+    line-height: 2;
+    position: relative;
+}
+
+.menu__link:hover {
+    color: #fffefe;
+}
+
+.menu__link::before {
+    content: "";
+    width: 0;
+    height: 2px;
+    border-radius: 2px;
+    background-color: #3961b9;
+    position: absolute;
+    bottom: -0.25rem;
+    right: 0;
+    transition:
+        right 0.4s,
+        width 0.4s,
+        left 0.4s;
+}
+
+.menu__link:hover::before {
+    width: 100%;
+    left: 0;
+}
+
+.main {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+
+.square1 {
+    background-color: #fff;
+    padding: 10px;
+    width: 250px;
+    height: 50px;
+    text-align: center;
+    background-color: #3961b9;
+    color: #fff;
+    font-size: large;
+    border-radius: 10px 25px;
+}
+
+.square2 {
+    font-size: large;
+    background-color: #fff;
+    padding: 10px;
+    width: 250px;
+    height: 50px;
+    text-align: center;
+    background-color: orange;
+    color: #fff;
+    border-radius: 10px 25px;
+}
+
+.square3 {
+    font-size: large;
+    background-color: #fff;
+    padding: 10px;
+    width: 250px;
+    height: 50px;
+    text-align: center;
+    background-color: green;
+    color: #fff;
+    border-radius: 10px 25px;
+}
+
+p {
+    margin: auto;
+    color: rgb(255, 253, 253);
+}
+
+footer {
+    background-color: orange;
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    color: #ffffff;
+    position: fixed;    
+    bottom: 0;
+}
+span{
+    color: blue;
+}

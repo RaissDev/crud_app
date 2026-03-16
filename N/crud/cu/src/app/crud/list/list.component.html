@@ -1,0 +1,39 @@
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<div class="all">
+    <div class="title">
+        <h1>THE NAMS OF THE STUDENTS</h1>
+        <button [routerLink]="['/add']" class="btn-add">Add New Students</button>
+    </div>
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>Name</th>
+                    <th>Last Name</th>
+                    <th>Age</th>
+                    <th>Gender</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr *ngFor="let student of students" class="active-row">
+                    <td> {{student.id}} </td>
+                    <td> {{student.name}} </td>
+                    <td> {{student.last_name}} </td>
+                    <td> {{student.age}} </td>
+                    <td> {{student.gender}} </td>
+                    <td class="btn"><button (click)="delete(student.id)" class="btn-delete">DELETE <i
+                                class="fa-solid fa-trash-can"></i></button>
+                        <button [routerLink]="['/update',student.id]" class="btn-update">UPDATE <i
+                                class="fa-solid fa-pen-to-square"></i></button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <router-outlet></router-outlet>
+
+</div>

@@ -1,0 +1,28 @@
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<div class="center">
+    <div class="all">
+        <div class="btn-back">
+            <button [routerLink]="['']"><i class="fa-solid fa-backward"></i> BACK</button>
+            <h3>Update student</h3>
+        </div>
+        <div class="inputs">
+            <label>Name</label>
+            <input type="text" class="input" placeholder="NAM" [(ngModel)]='name' #nameM="ngModel" required>
+            <span *ngIf="nameM.invalid && nameM.touched">Name is required</span>
+            <label>Last Name</label>
+            <input type="text" class="input" placeholder="LAST NAME" [(ngModel)]="last_name" #last="ngModel" required>
+            <span *ngIf="last.invalid && last.touched">LAST NAME is required</span>
+            <label>Age</label>
+            <input type="number" class="input" placeholder="AGE" [(ngModel)]="age" #agee="ngModel" required>
+            <span *ngIf="agee.invalid && agee.touched">AGE is required</span>
+            <label>
+            <input type="radio" name="gender" value="Male" [(ngModel)]="gender">
+            Male</label>
+            <label>
+            <input type="radio" name="gender" value="Female"  [(ngModel)]="gender">
+            Female</label>
+        </div>
+        <div class="btn-add"> <button (click)="update()">Update students</button>
+        </div>
+    </div>
+</div>

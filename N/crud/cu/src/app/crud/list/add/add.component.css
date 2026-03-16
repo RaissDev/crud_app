@@ -1,0 +1,103 @@
+
+.all {
+    background-color:#fff5f5;
+    height: 460px;
+    width: 70%;
+    border-radius: 10px 20px;
+    margin-left: 10%;
+    margin-top: 2%;
+}
+
+.inputs {
+    display: flex;
+    flex-direction: column;
+    margin-top: inherit;
+}
+
+.btn-back {
+    display: flex;
+    background-color: #6e6c6c;
+    height: 60px;
+}
+.btn-back h3{
+    margin: auto;
+    color: #ffffff;
+    font-weight: 200;
+    font-size: 50px;
+}
+
+.btn-back button {
+    margin: inherit;
+    width: 120px;
+    height: 40px;
+    cursor: pointer;
+    align-items: center;
+    background: rgba(241, 245, 243, 0.776);
+    border: none;
+    border-radius: 5px;
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.15);
+    margin: 15px;
+}
+.btn-back button:hover{
+    color: #ffffff;
+    background:rgba(72, 74, 73, 0.696); ;
+}
+
+/* From Uiverse.io by ercnersoy */
+.input {
+    border: 1px solid #6e6c6c ;
+    padding: 1rem;
+    border-radius: 5px;
+    margin: 10px;
+    transition: 0.3s;
+    height: 5px;
+}
+
+.input:focus {
+    outline-color: #e8e8e8;
+    background: #e8e8e8;
+    box-shadow:
+        inset 20px 20px 60px #c5c5c5,
+        inset -20px -20px 60px #ffffff;
+    transition: 0.3s;
+}
+
+label{
+    color: #000000;
+    margin-left: 15px ;
+}
+
+.btn-add {
+    display: flex;
+    justify-content: end;
+    margin: 15px;
+}
+
+.btn-add button {
+    width: 180px;
+    height: 40px;
+    cursor: pointer;
+    align-items: center;
+    background: rgb(23, 207, 72);
+    border: none;
+    border-radius: 5px;
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.15);
+    margin: 15px;
+}
+
+.btn-add button:hover {
+    color: #fffbfb;
+    background: green;
+}
+
+.ng-invalid.ng-touched{
+    border: 2px solid red;
+}
+.ng-valid{
+    border: 2px solid green;
+}
+span{
+    font-size: 15px;
+    text-align: center;
+    color: red;
+}
