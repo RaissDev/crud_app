@@ -3,6 +3,7 @@
 <div class="all">
     <div class="title">
         <h1>THE NAMS OF THE STUDENTS</h1>
+        <input type="text" placeholder="Search" [(ngModel)]="searchh" (input)="search()">
         <button [routerLink]="['/add']" class="btn-add">Add New Students</button>
     </div>
     <div class="table-container">

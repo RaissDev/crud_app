@@ -1,4 +1,4 @@
-.all{
+.all {
   background-color: rgba(255, 246, 246, 0.936);
   margin: 3%;
 }
@@ -98,12 +98,17 @@ table tbody tr.active-row {
   box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.15);
   margin: 15px;
 }
-.btn-add:hover{
+.btn-add:hover {
   color: #fffbfb;
   background: green;
 }
-.title h1{
+.title h1 {
   font-size: 20px;
   margin: 15px;
-  
+}
+input {
+  height: 28px;
+  margin-top: 17px;
+  border-radius: 5px;
+  border: 1px;
 }

@@ -25,6 +25,19 @@ app.get('/student', async (req, res) => {
         res.status(500).json({ error: e.message });
     }
 })
+
+app.get('/student/search', async (req, res) => {
+    const { searchh } = req.query
+    try {
+        const result = await pool.query("select id, name, last_name, age , gender from students.student WHERE name ILIKE $1 OR last_name ILIKE $1", [`%${searchh}%`]);
+        res.json(result.rows);
+        console.log(result.rows)
+    } catch (e) {
+        console.error("SELECT API ", e.message);
+        res.status(500).json({ error: e.message });
+    }
+})
+
 app.get('/student/countt', async (req, res) => {
 
     try {

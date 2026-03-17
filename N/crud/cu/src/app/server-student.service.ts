@@ -32,4 +32,7 @@ export class ServerStudentService {
   count_gFemale(){
     return this.http.get<any>(`${this.url}/counttf`)
   }
+  search(search:string){
+    return this.http.get<any>(`${this.url}/search?searchh=${search}`)
+  }
 }

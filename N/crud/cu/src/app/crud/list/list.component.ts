@@ -15,6 +15,7 @@ export class ListComponent {
   constructor(private serv: ServerStudentService , private app:AppComponent) {}
 
   students: any[] = [];
+  searchh :string = '';
 
   ngOnInit() {
     this.getall();
@@ -34,5 +35,11 @@ export class ListComponent {
     });
   }
 
+  search(){
+    
+    this.serv.search(this.searchh).subscribe((data:any)=>{
+      this.students = data
+    })
+  }
 
 }
